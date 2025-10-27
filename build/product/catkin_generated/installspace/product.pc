@@ -1,0 +1,8 @@
+prefix=/home/alya/product/install
+
+Name: product
+Description: Description of product
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: message_runtime roscpp std_msgs

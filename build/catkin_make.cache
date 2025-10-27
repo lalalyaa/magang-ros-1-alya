@@ -1,0 +1,2 @@
+product
+-DCATKIN_DEVEL_PREFIX=/home/alya/product/devel -DCMAKE_INSTALL_PREFIX=/home/alya/product/install -G Unix Makefiles
